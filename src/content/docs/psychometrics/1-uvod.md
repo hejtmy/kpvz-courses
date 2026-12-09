@@ -6,3 +6,8 @@ presentation:
 sidebar:
   order: 11
 ---
+
+:::note[Povinná literatura]
+
+Kapitola 1. - Psychometrics and the Importance of Psychological Measurement
+:::

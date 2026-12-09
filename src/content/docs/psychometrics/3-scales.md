@@ -7,3 +7,7 @@ sidebar:
   order: 13
 ---
 
+:::note[Povinná literatura]
+
+Kapitola 2. - Scaling
+:::
