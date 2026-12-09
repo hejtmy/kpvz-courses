@@ -130,6 +130,11 @@ Prezentace jsou vložené přímo u odpovídajících přednášek:
 
 - [1. cviko – Poruchy vnímání a iluze](/psychology-introduction/3-perception/#cvika)
 - [2. cviko – Paměť pod lupou: mýty a fakta](/psychology-introduction/4-learning-memory/#cvika)
+- [3. cviko – Myšlení a imaginace](/psychology-introduction/5-thinking-imagination/#cvika)
+- [4. cviko – Osobnost](/psychology-introduction/6-personality-inteligence/#cvika)
+- [5. cviko – Vědomí, pozornost, spánek a bdění](/psychology-introduction/7-consciousness-attention-sleep/#cvika)
+
+
 
 ## Komunikace
 

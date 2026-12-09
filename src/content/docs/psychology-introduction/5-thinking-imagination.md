@@ -14,3 +14,9 @@ Kapitola Myšlení a jazyk: str. 389-412 (Pojmy, Usuzování, Imaginace a Myšle
 :::presentation
 :::
 
+## Cvika
+
+### 3. cviko – Myšlení a imaginace
+
+:::canva{src="https://www.canva.com/design/DAHdOvo3oGE/weMb7M7Zj_yS8tKE7kIbiQ/view?embed"}
+:::
