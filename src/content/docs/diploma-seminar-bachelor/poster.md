@@ -1,11 +1,13 @@
 ---
 title: Poster 
 description: Pokyny pro vytvoření posteru k diplomovému semináři
+sidebar:
+  order: 21
 ---
 
 Každý student si připraví jednoduchý poster formátu A1, ve kterém nastíní základy projektu – jeho cíle a postupy řešení
 
-Na konci diplomního semináře (poslední hodina) pořádáme velkou posterovou sekci (s více než 30 studenty), kde studenti prezentují svůj výzkum a to jak svým kolegům, tak i nám, členům katedry. Shromažďují zpětnou vazbu a trénují své prezentační dovednosti. A doufáme, že tato akce poslouží i jako příjemné seznámení mezi katedrou a studenty 😄
+Na konci diplomního semináře (poslední hodina, letos v pondělí 4. 1. 2027) pořádáme velkou posterovou sekci (s více než 30 studenty), kde studenti prezentují svůj výzkum a to jak svým kolegům, tak i nám, členům katedry. Shromažďují zpětnou vazbu a trénují své prezentační dovednosti. A doufáme, že tato akce poslouží i jako příjemné seznámení mezi katedrou a studenty 😄
 
 Níže jsou instrukce a doporučení, jak takový poster připravit
 

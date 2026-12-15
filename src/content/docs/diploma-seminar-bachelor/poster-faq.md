@@ -1,11 +1,15 @@
 ---
 title: Postery FAQ
 description: Nejčastější dotazy k posterům
+sidebar:
+  order: 22
 ---
+
+Poster session proběhne v **pondělí 4. 1. 2027**.
 
 ## V jakém formátu se předávají postery?
 
-Postery se předávají v formátu A1 v PDF na následujícím odkazu: https://airtable.com/appDaDOZePbhhfVdo/pag5yeaqdQs3E5Qae/form
+Postery se předávají ve formátu A1 v PDF přes [formulář pro odevzdání posteru](https://airtable.com/appDaDOZePbhhfVdo/pag5yeaqdQs3E5Qae/form).
 
 ## Musím jej mít vytištěný?
 
