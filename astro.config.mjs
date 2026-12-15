@@ -31,7 +31,7 @@ export default defineConfig({
           lang: 'cs',
         },
       },
-      social: [{ icon: 'seti:html', label: 'web', href: 'https://kpvz.cyberspacelab.cz' }],
+      social: [{ icon: 'seti:html', label: 'web', href: 'https://www.fhspsych.cz' }],
       sidebar: [
         { label: 'Odevzdávání projektu', link: '/odevzdani-projektu/' },
         {
