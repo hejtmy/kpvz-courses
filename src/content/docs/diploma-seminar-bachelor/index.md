@@ -10,7 +10,7 @@ Studenti vypracovávající bakalářskou práci jsou povinni navštěvovat Dipl
 :::note[Povinnosti a termíny 2026/27]
 V prvním semestru jsou dva klíčové termíny, které musí student a jeho vedoucí splnit:
 
-1. **Poster session – pondělí 4. 1. 2027** (poslední hodina semestru, typicky 120–180 minut). Účast s krátkým metodologickým posterem formátu A1 je povinná. PDF posteru odevzdejte předem přes [formulář pro postery](https://airtable.com/appDaDOZePbhhfVdo/pag5yeaqdQs3E5Qae/form), viz [Postery FAQ](/diploma-seminar-bachelor/poster-faq/).
+1. **Poster session – pondělí 4. 1. 2027** (poslední hodina semestru, typicky 120–180 minut). Účast s krátkým metodologickým posterem formátu A1 je povinná. PDF posteru odevzdejte **do středy 30. 12. 2026** přes [formulář pro postery](https://airtable.com/appDaDOZePbhhfVdo/pag5yeaqdQs3E5Qae/form), viz [Postery FAQ](/diploma-seminar-bachelor/poster-faq/).
 2. **Kompletní projektový návrh (5–10 stran) – do konce ledna 2027.** Projekt odevzdává **vedoucí práce**, ne student. Viz [Výzkumný projekt](/diploma-seminar-bachelor/research-project/).
 :::
 
