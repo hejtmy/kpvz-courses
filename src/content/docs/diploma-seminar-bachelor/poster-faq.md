@@ -5,7 +5,7 @@ sidebar:
   order: 22
 ---
 
-Poster session proběhne v **pondělí 4. 1. 2027**.
+Poster session proběhne v **pondělí 4. 1. 2027**. PDF posteru odevzdejte **do středy 30. 12. 2026**.
 
 ## V jakém formátu se předávají postery?
 
@@ -13,7 +13,7 @@ Postery se předávají ve formátu A1 v PDF přes [formulář pro odevzdání p
 
 ## Musím jej mít vytištěný?
 
-Ano, postery budou fyzicky viset na stěnách :) Pokud chcete, abychom vám poster vytiskli na naše náklady my, odevzdejte PDF včas dle instrukcí na odkazu výše. V opačném případě jej na poster session musíte donést vytištěný sami. Zdali zvolíte barevný či černobílý je na vás, musí však být čitelný :)
+Ano, postery budou fyzicky viset na stěnách :) Pokud chcete, abychom vám poster vytiskli na naše náklady my, odevzdejte PDF do 30. 12. 2026 přes formulář výše. V opačném případě jej na poster session musíte donést vytištěný sami. Zdali zvolíte barevný či černobílý je na vás, musí však být čitelný :)
 
 ## V jakém jazyce má poster být?
 
