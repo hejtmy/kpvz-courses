@@ -13,6 +13,8 @@ Níže jsou instrukce a doporučení, jak takový poster připravit
 
 # Ukázky
 
+Všechny postery z loňské poster session (leden 2026) si můžete prohlédnout ve [virtuální výstavě KPVŽ Virtual](https://kpvz-virtual.vercel.app/?room=posters-2026-bachelor).
+
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
 
 ![Příklad posteru 1](../../../assets/courses/diploma-seminar-bachelor/posters/example1.jpeg)
